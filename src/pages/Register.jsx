@@ -16,7 +16,7 @@ const Register = () => {
     e.preventDefault();
     setError('');
     try {
-      await axios.post('http://localhost:3000/api/register', credentials);
+      await axios.post('/api/register', credentials);
       // Automatically navigate to login upon successful registration
       navigate('/login');
     } catch (err) {

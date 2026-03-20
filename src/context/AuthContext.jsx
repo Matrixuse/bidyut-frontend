@@ -2,6 +2,9 @@ import React, { createContext, useState, useEffect } from 'react';
 import axios from 'axios';
 import { jwtDecode } from 'jwt-decode';
 
+// Set API base URL from Vite env or fallback to deployed backend
+axios.defaults.baseURL = import.meta.env.VITE_API_URL || 'https://bidyut-backend-1k09.onrender.com';
+
 export const AuthContext = createContext();
 
 export const AuthProvider = ({ children }) => {

@@ -12,7 +12,7 @@ const Profile = () => {
     if (token) {
       const fetchProfile = async () => {
         try {
-          const res = await axios.get('http://localhost:3000/api/profile');
+          const res = await axios.get('/api/profile');
           setProfileData(res.data.user);
         } catch (err) {
           setError('Failed to load profile data');

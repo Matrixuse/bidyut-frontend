@@ -17,7 +17,7 @@ const Login = () => {
     e.preventDefault();
     setError('');
     try {
-      const res = await axios.post('http://localhost:3000/api/login', credentials);
+      const res = await axios.post('/api/login', credentials);
       login(res.data.token, res.data.user);
       navigate('/profile');
     } catch (err) {
